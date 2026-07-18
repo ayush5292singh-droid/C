@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Secret Locker</title>
+<style>
+body{
+font-family:Arial;
+background:#222;
+color:white;
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+margin:0;
+}
+.box{
+background:#333;
+padding:20px;
+border-radius:10px;
+text-align:center;
+width:300px;
+}
+input{
+padding:10px;
+width:90%;
+margin:10px 0;
+}
+button{
+padding:10px 20px;
+cursor:pointer;
+}
+#message{
+display:none;
+font-size:30px;
+font-weight:bold;
+color:yellow;
+margin-top:20px;
+}
+</style>
+</head>
+<body>
+
+<div class="box">
+<h2>🔒 Secret Locker</h2>
+<input type="password" id="pass" placeholder="Enter Password">
+<br>
+<button onclick="unlock()">Open Locker</button>
+<div id="message">"kam karle jakar strugling producer 😂</div>
+</div>
+
+<script>
+const password="1234";
+
+function unlock(){
+let p=document.getElementById("pass").value;
+if(p===password){
+document.getElementById("message").style.display="block";
+}else{
+alert("Wrong Password!");
+}
+}
+</script>
+
+</body>
+</html>
